@@ -1,0 +1,6 @@
+{
+  "model": "logreg_smote",
+  "use_smote": true,
+  "val_auprc": 0.6809699435806956,
+  "random_state": 42
+}

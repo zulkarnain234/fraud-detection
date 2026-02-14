@@ -1,0 +1,5 @@
+Local data/
+*.csv
+*.zip
+*.exe
+models/

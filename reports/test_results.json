@@ -1,0 +1,42 @@
+{
+  "model": "logreg_smote",
+  "test_auprc": 0.7176641801186614,
+  "confusion_matrix_threshold_0.5": [
+    [
+      55407,
+      1457
+    ],
+    [
+      9,
+      89
+    ]
+  ],
+  "classification_report_threshold_0.5": {
+    "0": {
+      "precision": 0.9998375920311823,
+      "recall": 0.9743774620146314,
+      "f1-score": 0.9869433558959744,
+      "support": 56864.0
+    },
+    "1": {
+      "precision": 0.057567917205692105,
+      "recall": 0.9081632653061225,
+      "f1-score": 0.10827250608272507,
+      "support": 98.0
+    },
+    "accuracy": 0.9742635441171307,
+    "macro avg": {
+      "precision": 0.5287027546184372,
+      "recall": 0.941270363660377,
+      "f1-score": 0.5476079309893497,
+      "support": 56962.0
+    },
+    "weighted avg": {
+      "precision": 0.998216468683461,
+      "recall": 0.9742635441171307,
+      "f1-score": 0.9854316508420489,
+      "support": 56962.0
+    }
+  },
+  "note": "For imbalanced data, prefer PR-AUC/AUPRC and tune threshold for business needs."
+}
