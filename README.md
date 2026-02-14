@@ -51,4 +51,4 @@ Outputs:
 - `data/` (raw CSV ignored in git)
 
 ## Author
-Zulkarnain [Last Name]
+Zulkarnain Kapadia.
